@@ -11,6 +11,7 @@
 <p align="center">
   <a href="https://github.com/prakha194/Melzo-Extension/releases/latest"><img src="https://img.shields.io/github/v/release/prakha194/Melzo-Extension?style=flat-square" alt="Release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-green?style=flat-square" alt="License"></a>
+  <a href="https://github.com/prakha194/Melzo-Extension/releases"><img src="https://img.shields.io/github/downloads/prakha194/Melzo-Extension/total?label=downloads&color=1DB954&style=flat-square" alt="Downloads"></a>
   <a href="https://github.com/prakha194/Melzo"><img src="https://img.shields.io/badge/made_for-Melzo-1DB954?style=flat-square" alt="Made for Melzo"></a>
 </p>
 
