@@ -1,10 +1,10 @@
 {
   "id": "io.github.prakha194.melzo.stream",
   "name": "Melzo — Spotify Pro",
-  "version": "1.0.6",
-  "versionCode": 7,
+  "version": "1.0.7",
+  "versionCode": 8,
   "author": "Prashant",
-  "description": "Made for Melzo, an ad-free Spotify music player. Streams and downloads high-quality audio from YouTube Music: it searches in the song's own language and picks the official recording.",
+  "description": "Made for Melzo, an ad-free Spotify music player. Streams and downloads high-quality audio from YouTube Music. Login with your Spotify Gmail, Download now app https://prakha194.github.io/Melzo/index.html",
   "homepage": "https://github.com/prakha194/Melzo-Extension",
   "category": "tools",
   "tags": [
@@ -14,7 +14,7 @@
     "melzo",
     "multilingual"
   ],
-  "changelog": "Major upgrade in quality, for you all. If you like it, please vote 👍 on the Ratings issue.",
+  "changelog": "Major upgrade 2x in quality, for you all. If you like it, please vote 👍 on the Ratings issue.",
   "actions": [
     {
       "name": "audio.source",
